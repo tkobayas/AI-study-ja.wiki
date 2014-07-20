@@ -1,4 +1,4 @@
-**analysis of algorithms** と big O notation は特定のアルゴリズムの効率性について語ることはできるが、その問題に対してよりよいアルゴリズムがあるかどうかについては語れない。 **complexity analysis** は問題自身を分析する。最初のクラス区分はその問題が多項時間で解ける(P)か、多項時間で解けるかどうか非決定的である(NP)か、だ。
+**analysis of algorithms** と big O notation (http://ja.wikipedia.org/wiki/ランダウの記号) は特定のアルゴリズムの効率性について語ることはできるが、その問題に対してよりよいアルゴリズムがあるかどうかについては語れない。 **complexity analysis** は問題自身を分析する。最初のクラス区分はその問題が多項時間で解ける(P)か、多項時間で解けるかどうか非決定的である(NP)か、だ。
 
 NP (Non-deterministic Polynomial time) は、なんらかのアルゴリズムで解を推測した後、多項時間でその解を検算できる問題のクラスである。そのアルゴリズムが常に最適解を出せるのであれば、それは P 問題である。
 - http://ja.wikipedia.org/wiki/NP
