@@ -3,3 +3,9 @@ reflex agent (a direct mapping from states to actions) はマッピングが大�
 asymptotic complexity や [NP-completeness](https://github.com/tkobayas/AI-study-ja/wiki/NP-completeness) がわからない人は Appendix A を参照すること.
 
 ### 3.1 Problem-Solving Agents
+### 3.2 Example Problems
+### 3.3 Searching for Solutions
+### 3.4 Uninformed Search Strategies
+### 3.5 Avoiding Repeated States
+### 3.6 Searching with Partial Information
+### 3.7 Summary
