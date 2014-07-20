@@ -2,9 +2,9 @@ reflex agent (a direct mapping from states to actions) はマッピングが大�
 
 asymptotic complexity や NP-completeness がわからない人は Appendix A を参照すること.
 
-http://ja.wikipedia.org/wiki/ランダウの記号
-http://ja.wikipedia.org/wiki/NP
-http://ja.wikipedia.org/wiki/NP困難
-http://ja.wikipedia.org/wiki/NP完全問題
+* http://ja.wikipedia.org/wiki/ランダウの記号
+* http://ja.wikipedia.org/wiki/NP
+* http://ja.wikipedia.org/wiki/NP困難
+* http://ja.wikipedia.org/wiki/NP完全問題
 
 ### 3.1 Problem-Solving Agents
