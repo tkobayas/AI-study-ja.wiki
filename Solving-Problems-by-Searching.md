@@ -29,6 +29,16 @@ Solution は initial state から goal state までの path。 Optimal solution 
 
 ...
 ### 3.3 Searching for Solutions
+initial state + successor function から定義される state space から生成される search tree もしくは search graph を使って探索する。
+
+search node (search tree のためのデータ構造)と state (世界の状態)をごっちゃにしないように。
+
+アルゴリズムのパフォーマンスの評価方法
+* Completeness : solutionがひとつのとき、ちゃんと見つけられるか
+* Optimality : Optimal solution を見つけられるか
+* Time complexity : 所要時間
+* Space complexity : 所要メモリ
+
 ### 3.4 Uninformed Search Strategies
 ### 3.5 Avoiding Repeated States
 ### 3.6 Searching with Partial Information
