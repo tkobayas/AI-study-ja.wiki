@@ -39,8 +39,19 @@ search node (search tree のためのデータ構造)と state (世界の状態)
 * Time complexity : 所要時間
 * Space complexity : 所要メモリ
 
+Factors of complexity
+* b : the branching factor
+* d : the depth of the shallowest goal node
+* m : the maximum length of any path in the state space
+
 ### 3.4 Uninformed Search Strategies
 **Breadth-first search**
+TREE-SEARCH(problem, FIFO-QUEUE())
+
+Time  : O(b^(d+1))
+Space : O(b^(d+1))
+
+一般的に、exponential-complexity search problem は uninformed method では解決できない（smallest instances の場合以外）
 
 **Uniform-cost search**
 
