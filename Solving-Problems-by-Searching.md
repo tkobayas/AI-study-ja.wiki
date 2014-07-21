@@ -41,10 +41,15 @@ search node (search tree のためのデータ構造)と state (世界の状態)
 
 ### 3.4 Uninformed Search Strategies
 **Breadth-first search**
+
 **Uniform-cost search**
+
 **Depth-first search**
+
 **Depth-limited search**
+
 **Iterative deepening depth-firtst search**
+
 **Bidirectional search**
 
 
