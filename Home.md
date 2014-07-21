@@ -1,6 +1,6 @@
 1. Artificial Intelligence
 2. Intelligent Agents
-3. Solving Problems by Searching
+3. [Solving Problems by Searching](https://github.com/tkobayas/AI-study-ja/wiki/Solving-Problems-by-Searching)
 4. Informed Search and Exploration
 5. Constraint Satisfaction Problems
-6. [Solving Problems by Searching](https://github.com/tkobayas/AI-study-ja/wiki/Solving-Problems-by-Searching)
+6. Adversarial Search
