@@ -4,6 +4,7 @@ asymptotic complexity や [NP-completeness](https://github.com/tkobayas/AI-study
 
 ### 3.1 Problem-Solving Agents
 お題：ルーマニアで旅行。Aradから都市を回ってBucharestへ(Goal)。
+
 formulate -> search -> execute を繰り返す
 
 ### 3.2 Example Problems
