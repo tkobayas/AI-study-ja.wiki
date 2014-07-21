@@ -46,10 +46,11 @@ Factors of complexity
 
 ### 3.4 Uninformed Search Strategies
 **Breadth-first search**
+
 TREE-SEARCH(problem, FIFO-QUEUE())
 
-Time  : O(b^(d+1))
-Space : O(b^(d+1))
+* Time  : O(b^(d+1))
+* Space : O(b^(d+1))
 
 一般的に、exponential-complexity search problem は uninformed method では解決できない（smallest instances の場合以外）
 
