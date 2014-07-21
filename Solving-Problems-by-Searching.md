@@ -20,11 +20,13 @@ Solution は initial state から goal state までの path。 Optimal solution 
 * Vacuum world (See Chapter 2) : 掃除機で各部屋を掃除する
 * 8-puzzle : カチャカチャするやつ。NP-complete
 * 8-queens : チェスのやつ。better formulation で state space が激減するがそれでも 100-queen ならでかい
+
 **Real-world problems**
 * route-finding problem : いつもの
 * Touring problem : 「各都市を必ず一度訪れる」とか
 * traveling salesperson problem (TSP) : http://ja.wikipedia.org/wiki/巡回セールスマン問題 。NP-hard
 * VLSI layout
+
 ...
 ### 3.3 Searching for Solutions
 ### 3.4 Uninformed Search Strategies
