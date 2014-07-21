@@ -24,7 +24,7 @@ Solution は initial state から goal state までの path。 Optimal solution 
 **Real-world problems**
 * route-finding problem : いつもの
 * Touring problem : 「各都市を必ず一度訪れる」とか
-* traveling salesperson problem (TSP) : 巡回セールスマン問題(http://ja.wikipedia.org/wiki/巡回セールスマン問題 )NP-hard
+* traveling salesperson problem (TSP) : 巡回セールスマン問題(http://ja.wikipedia.org/wiki/巡回セールスマン問題 ) NP-hard
 * VLSI layout
 
 ...
