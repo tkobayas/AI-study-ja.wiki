@@ -94,5 +94,19 @@ init state と goal state から同時に breadth-first をやる。よって半
 goal state が限定できる場合のみ可能
 
 ### 3.5 Avoiding Repeated States
+
+nodeをメモリに持っておけば回避できる。
+
+TREE-SEARCH を GRAPH-SEARCH に修正。
+
+depth-firstとその仲間はノードを捨てられなくなるので、Spaceのメリットを失う。
+
 ### 3.6 Searching with Partial Information
+stateやactionの情報が不十分だったらどうなる？
+**Sensorless problems**
+init state とその後のstate が分からないケース。 -> でも action の結果により、起こりうる state を推測できる　(belief state)
+**Contingency problems**
+actionの結果が不定だが、その結果情報をセンサーが取得できるケース　See Chapter 12. 
+**Exploration problems**
+state も action も分からないケース。それらを発見できるよう agent は働かねばならない。
 ### 3.7 Summary
