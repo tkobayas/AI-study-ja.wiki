@@ -47,6 +47,8 @@ Factors of complexity
 ### 3.4 Uninformed Search Strategies
 **Breadth-first search**
 
+浅いものから順番に。基本
+
 TREE-SEARCH(problem, FIFO-QUEUE())
 
 * Time  : O(b^(d+1))
@@ -56,15 +58,40 @@ TREE-SEARCH(problem, FIFO-QUEUE())
 
 **Uniform-cost search**
 
+path cost の順序で breadth-first
+
+* Time  : O(b^(C/ε))
+* Space : O(b^(C/ε))
+
 **Depth-first search**
+
+一番深いのを優先。使用済みツリーを捨てられるので、Spaceは効率的だが、Timeは遅い
+
+* Time  : O(b^m)
+* Space : O(bm)
 
 **Depth-limited search**
 
+指定Depthまでの Depth-first
+
+* Time  : O(b^l)
+* Space : O(bl)
+
 **Iterative deepening depth-firtst search**
+
+depthを段階的にやる Depth-first。結果はいいとこ取り。uninformed ではこれがベストの場合が多い
+
+* Time  : O(b^d)
+* Space : O(bd)
 
 **Bidirectional search**
 
+init state と goal state から同時に breadth-first をやる。よって半分の深さで済む
 
+* Time  : O(b^(d/2))
+* Space : O(b^(d/2))
+
+goal state が限定できる場合のみ可能
 
 ### 3.5 Avoiding Repeated States
 ### 3.6 Searching with Partial Information
