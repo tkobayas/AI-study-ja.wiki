@@ -57,6 +57,26 @@ Simplified MA* (SMA*) : メモリが許す限り、best leaf を開く
 どのように探索すればよいか、agent が学ぶには？ metalevel state space. See Chapter 21 
 
 ### 4.2 Heuristic Functions
+8-puzzle で使える heuristic
+
+- h1 = the number of misplaced tiles
+- h2 = the sum of the distances of the tiles from their goal positions (Manhattan distance)
+
+どちらも admissible. h2 が better.
+
+**どうやって admissible heuristic を考えつくの？**
+
+The cost of an optimal solution to a relaxed problem is an admissible heuristic for the original problem.
+
+ABSOLVER : problem definition から 'relaxed problem' テクニックを使って、heuristic を生成する
+
+admissible heuristic が複数あり、dominant が見つからなければ、 h(n) = max {h1(n),...,hm(n)} を採用すればいい
+
+subproblem と pattern databases の組み合わせ
+
+inductive learning
+
+
 
 
 ### 4.3 Local Search Algorithms and Optimization Problem
