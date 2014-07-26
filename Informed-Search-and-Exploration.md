@@ -76,10 +76,32 @@ subproblem と pattern databases の組み合わせ
 
 inductive learning
 
-
-
-
 ### 4.3 Local Search Algorithms and Optimization Problem
+
+pathを考慮せず、goal state を目指す場合、 Local Search が使える。8-queensとか。他に、goalが判明した後の optimization problem にも使える。
+
+Local Search は、current state と、その隣のstateだけを見る。よって、横軸に 一次元の state space、縦軸に objective function (または cost)を取った、 state space landscape を描いて考察できる。
+
+**Hill-climbing search** (= greedy local search)
+
+次に、queenをひとつ、どこに動かすか、というのが succcessor. よりよい値を単純に選ぶ。それの繰り返しが、hill climbing. つまり登り続けるだけ。
+
+問題点は、局所的なピーク(Local maxima)や、複数のlocal maxima(Ridges)や、複数の同値、つまり高台(Plateaux)に対処できないこと。
+
+**Random-restart hill climbing**
+複数回、ランダムな initial state から hill climbing する。単純だが、local maxima が少ない問題では効果的。
+
+**Simulate annealing search**
+焼きなまし。いったんピークに来たあと、ゆっくり下げる。なぜ効果があるのかわからーん。
+
+**Local beam search**
+ランダムな複数 state から、パラレルに climb する。Random-restart との違いは、各スレッドがコミュニケートし、見込みの無いstate を捨てて、良さそうなステートにリソースを割り当てること。
+
+**Genetic algorithm**
+fitness function を用いて、候補 state を選び、Crossover して、子孫 state を作る。さらに一部を Mutation する。
+
+246****** という Crossover時の親の片割れは schema だと考えられる。生成された 24613578 は 246***** の instance である。
+
 ### 4.4 Local Search in Continuous Spaces
 ### 4.5 Online Search Agents and Unknown Environments
 ### 4.6 Summary
