@@ -92,7 +92,7 @@ Local Search は、current state と、その隣のstateだけを見る。よっ
 複数回、ランダムな initial state から hill climbing する。単純だが、local maxima が少ない問題では効果的。
 
 **Simulate annealing search**
-焼きなまし。いったんピークに来たあと、ゆっくり下げる。なぜ効果があるのかわからーん。
+焼きなまし。だんだん Temperature が下がってくる。下がってくると、bad move を受け入れる確率が下がってくる。 
 
 **Local beam search**
 ランダムな複数 state から、パラレルに climb する。Random-restart との違いは、各スレッドがコミュニケートし、見込みの無いstate を捨てて、良さそうなステートにリソースを割り当てること。
