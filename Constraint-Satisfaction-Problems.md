@@ -19,6 +19,7 @@ Forward checking : variable X の決定を反映し、variable Y の値の選択
 
 constraint propagation : ひとつの variable の制約から得られる implication を他のvariableに伝える。
  -> arc consistency : 2つの variable の値同士の制約を調べる
+ -> k-consistency : k個のvariable同士で評価
 
 
 
