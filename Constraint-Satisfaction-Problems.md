@@ -21,7 +21,13 @@ constraint propagation : ひとつの variable の制約から得られる impli
  -> arc consistency : 2つの variable の値同士の制約を調べる
  -> k-consistency : k個のvariable同士で評価
 
+resource constraint : variableに与える値の合計がnを超えないようにする。選択できる値の上限、下限を決定できる
 
+conflict set : 失敗を引き起こしたvariableのセット -> conflict set 内の直近のvariableに backjump する
+
+back jumpはforward checking を使っていれば不要のはず。
+
+conflict-directed back jumping : むずい
 
 ### 5.3 Local Search for Constraint Satisfaction Problems
 ### 5.4 The Structure of Problems
