@@ -30,5 +30,28 @@ back jumpはforward checking を使っていれば不要のはず。
 conflict-directed back jumping : むずい
 
 ### 5.3 Local Search for Constraint Satisfaction Problems
+
+Local search algorithm は CSP には効果的。Local search は制約に対する違反を無くすように手順を進めていく（例えば 8-queens を思い出そう）
+
+制約違反が最小になるようにする -> min-conflicts すごく効果的だぞ！
+
+
 ### 5.4 The Structure of Problems
+
+「問題の構造」も重要だ。
+
+問題を複数の subproblems に分割しよう。例えば、色分け問題からタスマニアは簡単に分割できるよね。
+
+tree グラフも簡単。 any tree-structured CSP can be solved in time linear in the number of variables. directed arc consistency or DAC を使う。
+
+次はtreeじゃないグラフをtreeグラフに変えてみよう。方法は
+
+- Node を取り除く
+ - いくつかの node (= cycle cutset) に固定値を与えることで、そのnodeを取り除く。結果がtreeになる
+ - 最小の cycle cutset を探すのは NP-hard
+- Nodes を collapse する
+ - connectされたsubproblemのセットにする
+ - それぞれを解決し、最後に全体を解決する
+ - minimal tree width の decomposition を探すのは NP-hard
+
 ### 5.5 Summary
