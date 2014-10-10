@@ -25,7 +25,7 @@ resource constraint : variableに与える値の合計がnを超えないよう�
 
 conflict set : 失敗を引き起こしたvariableのセット -> conflict set 内の直近のvariableに backjump する
 
-back jump + conflict set による branch prune はforward checking を使っていれば不要のはず。
+backjump (conflict set による backtracking) = branch prune はforward checking を使っていれば不要のはず。
 
 conflict-directed back jumping : むずい
 
