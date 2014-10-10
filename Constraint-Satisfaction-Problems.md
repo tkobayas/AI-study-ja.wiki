@@ -55,3 +55,11 @@ tree グラフも簡単。 any tree-structured CSP can be solved in time linear 
  - minimal tree width の decomposition を探すのは NP-hard
 
 ### 5.5 Summary
+
+----------------
+## 勉強会後
+3-consistency を hidden variable を使って 2-consistency にしよう！
+ -> hypergraph を graph にできた
+ ... graph の tree 化より一段階上のレベル？
+
+Drools で V1+V2+V3=1, V1+V2-V4=0, V1<=V2 実装してみよう。
