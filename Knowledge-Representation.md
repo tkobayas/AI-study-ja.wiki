@@ -5,6 +5,10 @@ Propositional Logic (命題論理)
 - http://ja.wikipedia.org/wiki/%E5%91%BD%E9%A1%8C%E8%AB%96%E7%90%86
 - 7.4 Propositional Logic: A Very Simple Logic
 
+First-Order Logic
+- http://ja.wikipedia.org/wiki/%E4%B8%80%E9%9A%8E%E8%BF%B0%E8%AA%9E%E8%AB%96%E7%90%86
+- Chapter 8 First-Order Logic
+
 ### 10.2 Categories and Object
 ### 10.3 Actions, Situations, and Events
 - Fluent : Functions and predicates that vary from one situation to the next.
