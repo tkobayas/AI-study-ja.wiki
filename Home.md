@@ -6,3 +6,5 @@
 6. Adversarial Search
 
 10. [Knowledge Representation](https://github.com/tkobayas/AI-study-ja/wiki/Knowledge-Representation)
+
+13. Uncertainty
