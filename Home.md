@@ -10,4 +10,4 @@
 10. [Knowledge Representation](https://github.com/tkobayas/AI-study-ja/wiki/Knowledge-Representation)
 11. 
 12. 
-13. Uncertainty
+13. [Uncertainty](https://github.com/tkobayas/AI-study-ja/wiki/Uncertainty)
