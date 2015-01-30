@@ -1,5 +1,5 @@
 ### 13.1 Acting Under Uncertainty
-Uncertainty のもと、飛行機出発の90分前に家を出るという rational decision はどうやったら出てくるのか。
+- Uncertainty のもと、飛行機出発の90分前に家を出るという rational decision はどうやったら出てくるのか。
 - "すべての歯痛=>虫歯" "すべての虫歯=>歯痛" のどちらも正しくはない
 - Laziness, Theoretical ignorance, Practical ignorance, degree of belief, probability theory, fuzzy logic
 - evidence によって probability は更新される
@@ -21,7 +21,7 @@ Uncertainty のもと、飛行機出発の90分前に家を出るという ratio
  - P(cavity|toothache)
  - product rule
  - P(X,Y) = P(X|Y)P(Y) で各値組み合わせの一覧を表す
-これらが uncertainty における logical implication と考えてはいけない。あくまで与えられた条件における probability だ
+- これらが uncertainty における logical implication と考えてはいけない。あくまで与えられた条件における probability だ
 
 ### 13.3 The Axioms of Probability
 ### 13.4 Inference Using Full Joint Distributions
