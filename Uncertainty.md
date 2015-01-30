@@ -5,6 +5,7 @@ Uncertainty のもと、飛行機出発の90分前に家を出るという ratio
 - evidence によって probability は更新される
 - Decision theory = probability theory + utility theory
 - Maximum Expected Utility (MEU) : An agent is rational if and only if it chooses the action that yields the highest expected utility, averaged over all the possible outcomes of the action
+
 ### 13.2 Basic Probability Notation
 - random variable : P(a)
 - atomic event : Cavity = false ^ Toothache = true とか
@@ -21,6 +22,7 @@ Uncertainty のもと、飛行機出発の90分前に家を出るという ratio
  - product rule
  - P(X,Y) = P(X|Y)P(Y) で各値組み合わせの一覧を表す
 これらが uncertainty における logical implication と考えてはいけない。あくまで与えられた条件における probability だ
+
 ### 13.3 The Axioms of Probability
 ### 13.4 Inference Using Full Joint Distributions
 ### 13.5 Independence
