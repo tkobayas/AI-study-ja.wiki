@@ -37,7 +37,8 @@
  - ΣP(D=di)=1
  - P(a)=ΣP(ei)
 - Why the axioms of probability are reasonable
- - 公理に反する予測をたてる Agent は負ける的な 
+ - 公理に反する予測をたてる Agent は負ける的な
+
 ### 13.4 Inference Using Full Joint Distributions
 ### 13.5 Independence
 ### 13.6 Bayes' Rule and its Use
