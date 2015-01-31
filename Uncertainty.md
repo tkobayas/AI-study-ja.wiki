@@ -19,11 +19,25 @@
 - Conditional probability
  - P(a|b)
  - P(cavity|toothache)
- - product rule
+ - product rule : P(a^b)=P(a|b)P(b)
  - P(X,Y) = P(X|Y)P(Y) で各値組み合わせの一覧を表す
 - これらが uncertainty における logical implication と考えてはいけない。あくまで与えられた条件における probability だ
 
 ### 13.3 The Axioms of Probability
+- Kolmogorov's axioms
+ - 0≦P(a)≦1
+ - P(true)=1 P(false)=0
+ - P(a∨b)=P(a)+P(b)-P(a^b)
+- Where do probabilities come from?
+ - frequentist (頻度論者)
+ - objectivist (客観論者)
+ - subjectivist (主観論者)
+ - 厳密な frequentist でも subjective を含んでしまう（完全に正確なデータは取れない）
+- Using the axioms of probability
+ - ΣP(D=di)=1
+ - P(a)=ΣP(ei)
+- Why the axioms of probability are reasonable
+ - 公理に反する予測をたてる Agent は負ける的な 
 ### 13.4 Inference Using Full Joint Distributions
 ### 13.5 Independence
 ### 13.6 Bayes' Rule and its Use
