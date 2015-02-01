@@ -61,3 +61,4 @@
  - naive Bayes model
 
 ### 13.7 The Wumpus World Revisited
+- 勉強会でやるかー
