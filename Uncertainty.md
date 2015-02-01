@@ -40,6 +40,11 @@
  - 公理に反する予測をたてる Agent は負ける的な
 
 ### 13.4 Inference Using Full Joint Distributions
+- probabilistic inference
+ - marginalization, conditioning : 普通に足す
+- O(2^n) : doesn't scale well
+- full joint distribution in tabular form is not practical
+
 ### 13.5 Independence
 ### 13.6 Bayes' Rule and its Use
 ### 13.7 The Wumpus World Revisited
