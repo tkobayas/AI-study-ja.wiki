@@ -46,5 +46,18 @@
 - full joint distribution in tabular form is not practical
 
 ### 13.5 Independence
+- 独立した事象は確率に影響を与えない
+
 ### 13.6 Bayes' Rule and its Use
+- P(a|b)P(b)=P(b|a)P(a)
+ - 3つの値が分かっていて、残りひとつを計算したいときに有用
+ - diagnostic knowledge P(m|s) is often more fragile than causal knowledge P(s|m)
+- Toothache と Catch は independent なので
+ - P(toothache ∧ catch | Cavity) = P(toothache|Cavity)P(catch|Cavity)
+- P(X,Y|Z)=P(X|Z)P(Y|Z)
+- これにより O(2^n) -> O(n)
+- conditional independence assertions can allow probabilistic systems to scale up; moreover, they are much more commonly available than absolute independence assertions
+- P(Cause, Effect1,...,Effectn)=P(Cause)ΠP(Effecti|Cause)
+ - naive Bayes model
+
 ### 13.7 The Wumpus World Revisited
