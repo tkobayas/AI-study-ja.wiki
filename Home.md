@@ -6,7 +6,7 @@
 6. Adversarial Search
 7. 
 8. 
-9. 
+9. [Planning](https://github.com/tkobayas/AI-study-ja/wiki/Planning)
 10. [Knowledge Representation](https://github.com/tkobayas/AI-study-ja/wiki/Knowledge-Representation)
 11. 
 12. 
