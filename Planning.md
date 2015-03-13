@@ -1,8 +1,8 @@
 - a sequence of actions that will achieve a goal = planning : OptaPlanner の plan とはちょっと違う
 - classical planning : fully observable, deterministic, finite, static, discrete
 
-### 11.1 The Planning Problem
-- difficulty
+## 11.1 The Planning Problem
+### difficulty
  - irrelevant actions
  - finding a good heuristic function
  - might not be able to use problem decomposition (でも nearly decomposable かも)
