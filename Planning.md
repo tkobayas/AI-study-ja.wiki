@@ -1,4 +1,16 @@
+- a sequence of actions that will achieve a goal = planning : OptaPlanner の plan とはちょっと違う
+- classical planning : fully observable, deterministic, finite, static, discrete
 ### 11.1 The Planning Problem
+- difficulty
+ - irrelevant actions
+ - finding a good heuristic function
+ - might not be able to use problem decomposition (でも nearly decomposable かも)
+- The Language of planning problems
+ - STRIPS (STanford Research Institute Problem Solver) language
+ - Literals in first-order state must be ground and function-free
+ - action schema
+  - precondition
+  - effect (add list / delete list)
 ### 11.2 Planning with State-Space Search
 ### 11.3 Partial-Order Planning
 ### 11.4 Planning Graphs
