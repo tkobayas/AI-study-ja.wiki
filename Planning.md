@@ -1,5 +1,6 @@
 - a sequence of actions that will achieve a goal = planning : OptaPlanner の plan とはちょっと違う
 - classical planning : fully observable, deterministic, finite, static, discrete
+
 ### 11.1 The Planning Problem
 - difficulty
  - irrelevant actions
@@ -13,8 +14,12 @@
  - -> effect (add list / delete list)
 
 ### 11.2 Planning with State-Space Search
+
 ### 11.3 Partial-Order Planning
+
 ### 11.4 Planning Graphs
+
 ### 11.5 Planning with Propositional Logic
+
 ### 11.6 Analysis of Planning Approaches
 
