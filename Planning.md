@@ -2,24 +2,23 @@
 - classical planning : fully observable, deterministic, finite, static, discrete
 
 ## 11.1 The Planning Problem
-### difficulty
+- difficulty
  - irrelevant actions
  - finding a good heuristic function
  - might not be able to use problem decomposition (でも nearly decomposable かも)
-- The Language of planning problems
- - STRIPS (STanford Research Institute Problem Solver) language
- - Literals in first-order state must be ground and function-free
- - action schema
- - -> precondition
- - -> effect (add list / delete list)
+### The Language of planning problems
+- STRIPS (STanford Research Institute Problem Solver) language
+- Literals in first-order state must be ground and function-free
+- action schema
+ - precondition
+ - effect (add list / delete list)
 
-### 11.2 Planning with State-Space Search
+## 11.2 Planning with State-Space Search
 
-### 11.3 Partial-Order Planning
+## 11.3 Partial-Order Planning
 
-### 11.4 Planning Graphs
+## 11.4 Planning Graphs
 
-### 11.5 Planning with Propositional Logic
+## 11.5 Planning with Propositional Logic
 
-### 11.6 Analysis of Planning Approaches
-
+## 11.6 Analysis of Planning Approaches
