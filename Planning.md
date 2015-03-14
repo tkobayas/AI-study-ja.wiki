@@ -19,12 +19,19 @@
 - STRIPS/ADL ができないこと : ramifications of actions (予期しない影響)
 
 ### Example: Air cargo transport
+- 勉強会で
 
 ### Example: The spare tire problem
+- 勉強会で
 
 ### Example: The blocks world
+- 勉強会で
 
 ## 11.2 Planning with State-Space Search
+- Planning のアルゴリズム
+ - state-space search -> action により state が変化するので、その各状態を探索する。precondition と effect が定義されているので、どちらの方向にも探索できる。
+
+### Forward state-space search
 
 ## 11.3 Partial-Order Planning
 
