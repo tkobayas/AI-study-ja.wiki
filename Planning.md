@@ -15,6 +15,14 @@
  - effect (add list / delete list)
 
 ### Expressiveness and extensions
+- STRIPS では不十分なので ADL (Action Description Language)
+- STRIPS/ADL ができないこと : ramifications of actions (予期しない影響)
+
+### Example: Air cargo transport
+
+### Example: The spare tire problem
+
+### Example: The blocks world
 
 ## 11.2 Planning with State-Space Search
 
