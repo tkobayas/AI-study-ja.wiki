@@ -84,23 +84,35 @@
 - most-constrained-variable : select the open condition that can be satisfied in the fewest number if ways
 
 ## 11.4 Planning Graphs
+- Heuristc を得るのに便利らしい
+- 直接 solution を得ることもできる
 - Figure 11.12
- - persistence action : Eat(Cake)とか。四角で囲んだアクション
+ - persistence action : 小さい四角のアクション。state を維持する
  - mutual exclusion (mutex) : グレーのライン
 
 ### Planning graphs for heuristic estimation
 - a literal that does not apper in the final level of the graph cannot be acheived by any plan
-- max-level heuristic
-- level sum heuristic
-- set-level heuristic
+- max-level heuristic : admissible
+- level sum heuristic : 各 goal の level cost を合計する。 inadmissible だが役に立つ
+- set-level heuristic : 各 goal のための literal が mutually exclusive じゃないときの level。多分一番良い
 
 ### The Graphplan algorithm
-
-あんまり読めてません
+- グラフから直接 solution を得る話
+- goal litrals が no-mutex かチェック 
+ - あれば solution が might exist なので、 extract する
+ - なければグラフを expand (今のレベルに action を入れ、次のレベルに state literals を入れる)
+- EXTRACT-SOLUTION で、action を level にはめ込む CSP が使える
+ - last level から順番に
+- planning は (このCSPの意味？) PSPACE-complete
+ - heuristic が必要。例えば greedy alogirithm based on the level cost of literals（最もコストの高い literal を選び、最も簡単な precondition の action を選ぶ）
 
 ### Termination of Graphplan
-
-あんまり読めてません
+- solution が無いときに中止しなくては
+- X monotonically increases or decreases
+ - Literals increase monotonically : 増え続けるというより、以降のlevelで現れ続ける
+ - Actions increase monotonically : 増え続けるというより、以降のlevelで現れ続ける
+ - Mutexes decrease monotonically : mutex が、以前のlevelで現れ続ける
+ - level は横這い... 同じになる なので terminate
 
 ## 11.5 Planning with Propositional Logic
 
