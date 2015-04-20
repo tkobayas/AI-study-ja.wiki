@@ -34,7 +34,7 @@
 ### Forward state-space search
 - progression planning とも言う
 - initial state / actions / goal test / step cost
-- 現実的には効率的でない
+- 現実的には効率的でないと、最近までは考えられていた
  - doesn't address the irrelevant action problem
  - bogs down without a good heuristic
 
