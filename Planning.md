@@ -51,7 +51,7 @@
  - Derive a relaxed problem -> gives admissible heuristic
  - Divide-and-conquer = subgoal independence assumption
 - Let us consider how to derive... : 勉強会で
-- empty-delete-list heuristic : The solution cost of the resulting relaxed problem
+- empty-delete-list heuristic : The solution cost of the resulting relaxed problem (negative effect を無視するやつ)
 - 現在いけてるのは progression planners using the empty-delete-list heuristic
 
 ## 11.3 Partial-Order Planning
