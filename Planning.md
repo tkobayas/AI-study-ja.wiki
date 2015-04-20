@@ -82,7 +82,7 @@
 
 ### Heuristics for partial-order planning
 - count the number of distinct open preconditions : used to choose which plan to refine
-- most-constrained-variable : select the open condition that can be satisfied in the fewest number if ways
+- most-constrained-variable : select the open condition that can be satisfied in the fewest number of ways
 
 ## 11.4 Planning Graphs
 - Heuristc を得るのに便利らしい
