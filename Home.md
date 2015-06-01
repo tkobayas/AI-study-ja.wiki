@@ -11,3 +11,8 @@
 11. 
 12. 
 13. [Uncertainty](https://github.com/tkobayas/AI-study-ja/wiki/Uncertainty)
+14.
+15.
+16.
+17.
+18. [Learning From Observations]
