@@ -12,6 +12,11 @@ learning agent は performance element (アクションする) と learning elem
 availability of prior knowledge も重要
 
 ## 18.2 Inductive Learning
+- f : function
+- h : hypothesis
+Ockham’s razor : 簡単な hypothesis でいこうぜ
+
+
 ## 18.3 Learning Decision Trees
 ### Decision trees as performance elements
 ### Expressiveness of decision trees
