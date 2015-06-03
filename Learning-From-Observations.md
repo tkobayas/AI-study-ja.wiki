@@ -1,4 +1,16 @@
+observation から inductive (帰納) learning するよ
 ## 18.1 Forms of Learning
+learning agent は performance element (アクションする) と learning element (より良い決定できるよう学ぶ) を持つ 
+- supervised
+ - 車の例：1,2,3
+- unsupervised
+ - ‘good/bad traffic day’
+ - 明確なoutputが無い
+- reinforcement
+ - チップがもらえなかった
+ - なんか学ぶ
+availability of prior knowledge も重要
+
 ## 18.2 Inductive Learning
 ## 18.3 Learning Decision Trees
 ### Decision trees as performance elements
