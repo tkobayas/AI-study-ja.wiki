@@ -14,6 +14,7 @@ availability of prior knowledge も重要
 ## 18.2 Inductive Learning
 - f : function
 - h : hypothesis
+
 Ockham’s razor : 簡単な hypothesis でいこうぜ
 
 
