@@ -16,3 +16,5 @@
 16. 
 17. 
 18. [Learning From Observations](https://github.com/tkobayas/AI-study-ja/wiki/Learning-From-Observations)
+19.
+20. [Statistical Learning Methods](https://github.com/tkobayas/AI-study-ja/wiki/Statistical-Learning-Methods)
