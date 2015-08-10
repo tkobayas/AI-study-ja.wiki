@@ -24,4 +24,4 @@
 24. 
 25. 
 26. 
-27. AI: Present and Future
+27. [AI: Present and Future](https://github.com/tkobayas/AI-study-ja/wiki/AI:-Present-and-Future)
