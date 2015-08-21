@@ -1,4 +1,5 @@
 「様々な環境において機能する汎用的なエージェントが作成できるようになるのか？」
+
 ### 27.1 Agent Components
 現在/未来にこれらは解決されるのか？
 - Interaction with the environment through sensors and actuators
@@ -11,6 +12,7 @@
  - 有用性。Ch.17 読まんとよくわからんか
 - Learning
  - Deep learning とはちょっと違うが
+
 ### 27.2 Agent Architectures
 - hybrid architecture
 - knowledge から得られた情報を Reflex に送る
@@ -18,6 +20,7 @@
  - 緊急時に優先する問題
 - decision-theoretic metareasoning
 - reflective architecture
+
 ### 27.3 Are We Going in the Right Direction?
 - Perfect rationality
 - Calculative rationality
@@ -25,4 +28,5 @@
 - Bounded optimality
  - asymptotic bounded optimality (ABO)
  - リソース運用の話にしか見えないが｡｡｡
+
 ### 27.4 What if AI Does Succeed?
