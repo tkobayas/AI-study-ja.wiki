@@ -9,7 +9,7 @@
 - Projecting, evaluating, and selecting future courses of action
  - hierarchical reinforcement learning
 - Utility as an expression of preferences
- - 有用性。Ch.17 読まんとよくわからんか
+ - 功利主義。Ch.17 読まんとよくわからんか
 - Learning
  - Deep learning とはちょっと違うが
 
