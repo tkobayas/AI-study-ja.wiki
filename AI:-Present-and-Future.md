@@ -11,7 +11,7 @@
 - Utility as an expression of preferences
  - 功利主義。Ch.17 読まんとよくわからんか
 - Learning
- - Deep learning とはちょっと違うが
+ - Office / Cafe を識別する。 Deep learning 
 
 ### 27.2 Agent Architectures
 - hybrid architecture
